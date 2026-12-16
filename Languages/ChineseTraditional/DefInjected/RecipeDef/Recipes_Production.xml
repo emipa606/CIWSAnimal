@@ -22,4 +22,10 @@
   <MakeSilverEgg.description>处理银蛋。</MakeSilverEgg.description>
   <!-- EN: 正在处理银蛋。 -->
   <MakeSilverEgg.jobString>正在处理银蛋。</MakeSilverEgg.jobString>
+  <!-- EN: Make GoldEgg -->
+  <!-- EN: Make GoldEgg. -->
+  <!-- EN: Making GoldEgg. -->
+  <!-- EN: Make SilverEgg -->
+  <!-- EN: Make SilverEgg. -->
+  <!-- EN: Making SilverEgg. -->
 </LanguageData>

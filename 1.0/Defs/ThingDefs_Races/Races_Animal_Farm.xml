@@ -2,8 +2,8 @@
 <Defs>
   <ThingDef ParentName="AnimalThingBase">
     <defName>GoldChicken</defName>
-    <label>老母鸡</label>
-    <description>下金蛋的老母鸡，发家致富的来源。</description>
+    <label>Old Hen</label>
+    <description>A hen that lays golden eggs—the key to building a fortune.</description>
     <statBases>
       <MoveSpeed>2.1</MoveSpeed>
       <ComfyTemperatureMin>0</ComfyTemperatureMin>
@@ -101,15 +101,15 @@
   </ThingDef>
   <PawnKindDef ParentName="AnimalKindBase">
     <defName>GoldChicken</defName>
-    <label>老母鸡</label>
+    <label>gold chicken</label>
     <race>GoldChicken</race>
     <combatPower>30</combatPower>
     <ecoSystemWeight>0.3</ecoSystemWeight>
-    <labelMale>老公鸡</labelMale>
-    <labelFemale>老母鸡</labelFemale>
+    <labelMale>old rooster</labelMale>
+    <labelFemale>old hen</labelFemale>
     <lifeStages>
       <li>
-        <label>小母鸡</label>
+        <label>chick</label>
         <bodyGraphicData>
           <texPath>Things/Pawn/Animal/Chicken/Chicken</texPath>
           <drawSize>0.45</drawSize>
@@ -121,7 +121,7 @@
         </dessicatedBodyGraphicData>
       </li>
       <li>
-        <labelMale>小公鸡</labelMale>
+        <labelMale>cockerel</labelMale>
         <bodyGraphicData>
           <texPath>Things/Pawn/Animal/Chicken/Chicken</texPath>
           <drawSize>0.75</drawSize>
@@ -160,8 +160,8 @@
   <!--大熊猫-->
   <ThingDef ParentName="AnimalThingBase">
     <defName>CIWSDaXiongMao</defName>
-    <label>大熊猫</label>
-    <description>天下无敌萌的大熊猫，战斗力一点都不强。</description>
+    <label>Giant Panda</label>
+    <description>The world’s cutest giant panda—but not exactly a powerhouse in battle.</description>
     <statBases>
       <MoveSpeed>4.6</MoveSpeed>
       <!--移动速度-->
@@ -344,13 +344,13 @@
   </ThingDef>
   <PawnKindDef ParentName="AnimalKindBase">
     <defName>CIWSDaXiongMao</defName>
-    <label>大熊猫</label>
+    <label>panda</label>
     <race>CIWSDaXiongMao</race>
     <combatPower>220</combatPower>
     <ecoSystemWeight>0.1</ecoSystemWeight>
     <lifeStages>
       <li>
-        <label>大熊猫幼崽</label>
+        <label>baby panda</label>
         <bodyGraphicData>
           <texPath>Things/Pawn/Animal/Bear/CIWSDaXiongMao</texPath>
           <drawSize>1.4</drawSize>
@@ -397,8 +397,8 @@
   <!--战熊-->
   <ThingDef ParentName="AnimalThingBase">
     <defName>ZhanXiong</defName>
-    <label>战熊</label>
-    <description>天下无敌的战熊，战斗力一点都不强。</description>
+    <label>War Bear</label>
+    <description>The "Invincible War Bear" isn't particularly strong in combat.</description>
     <statBases>
       <MoveSpeed>5.5</MoveSpeed>
       <!--移动速度-->
@@ -573,14 +573,14 @@
   </ThingDef>
   <PawnKindDef ParentName="AnimalKindBase">
     <defName>ZhanXiong</defName>
-    <label>战熊</label>
+    <label>war bear</label>
     <race>ZhanXiong</race>
     <canArriveManhunter>true</canArriveManhunter>
     <combatPower>1200</combatPower>
     <ecoSystemWeight>0.05</ecoSystemWeight>
     <lifeStages>
       <li>
-        <label>战熊幼崽</label>
+        <label>baby war bear</label>
         <bodyGraphicData>
           <texPath>Things/Pawn/Animal/Bear/ZhanXiong</texPath>
           <drawSize>1.4</drawSize>

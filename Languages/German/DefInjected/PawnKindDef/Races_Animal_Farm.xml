@@ -4,7 +4,6 @@
   <!-- EN: 大熊猫 -->
   <CIWSDaXiongMao.label>大熊猫</CIWSDaXiongMao.label>
   <!-- EN: 大熊猫幼崽 -->
-  <CIWSDaXiongMao.lifeStages.0.label>大熊猫幼崽</CIWSDaXiongMao.lifeStages.0.label>
   <!-- EN: PackHorse -->
   <CIWSPackHorse.label>PackHorse</CIWSPackHorse.label>
   <!-- EN: 驮马 -->
@@ -18,11 +17,22 @@
   <!-- EN: 老公鸡 -->
   <GoldChicken.labelMale>老公鸡</GoldChicken.labelMale>
   <!-- EN: 小母鸡 -->
-  <GoldChicken.lifeStages.0.label>小母鸡</GoldChicken.lifeStages.0.label>
   <!-- EN: 小公鸡 -->
-  <GoldChicken.lifeStages.1.labelMale>小公鸡</GoldChicken.lifeStages.1.labelMale>
   <!-- EN: 战熊 -->
   <ZhanXiong.label>战熊</ZhanXiong.label>
   <!-- EN: 战熊幼崽 -->
-  <ZhanXiong.lifeStages.0.label>战熊幼崽</ZhanXiong.lifeStages.0.label>
+  <!-- EN: panda -->
+  <!-- EN: baby panda -->
+  <CIWSDaXiongMao.lifeStages.baby_panda.label>Panda-Baby</CIWSDaXiongMao.lifeStages.baby_panda.label>
+  <!-- EN: Pack Horse -->
+  <!-- EN: gold chicken -->
+  <!-- EN: old hen -->
+  <!-- EN: old rooster -->
+  <!-- EN: chick -->
+  <GoldChicken.lifeStages.chick.label>Küken</GoldChicken.lifeStages.chick.label>
+  <!-- EN: cockerel -->
+  <GoldChicken.lifeStages.cockerel.labelMale>Hahn</GoldChicken.lifeStages.cockerel.labelMale>
+  <!-- EN: war bear -->
+  <!-- EN: baby war bear -->
+  <ZhanXiong.lifeStages.baby_war_bear.label>Baby-Kriegsbär</ZhanXiong.lifeStages.baby_war_bear.label>
 </LanguageData>

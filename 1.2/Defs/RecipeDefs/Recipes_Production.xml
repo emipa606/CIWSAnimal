@@ -23,9 +23,9 @@
 	</RecipeDef> -->
   <RecipeDef>
     <defName>MakeGoldEgg</defName>
-    <label>处理金蛋</label>
-    <description>处理金蛋。</description>
-    <jobString>正在处理金蛋。</jobString>
+    <label>Make GoldEgg</label>
+    <description>Make GoldEgg.</description>
+    <jobString>Making GoldEgg.</jobString>
     <workSpeedStat>SmeltingSpeed</workSpeedStat>
     <effectWorking>Cook</effectWorking>
     <soundWorking>Recipe_Machining</soundWorking>
@@ -56,9 +56,9 @@
   </RecipeDef>
   <RecipeDef>
     <defName>MakeSilverEgg</defName>
-    <label>处理银蛋</label>
-    <description>处理银蛋。</description>
-    <jobString>正在处理银蛋。</jobString>
+    <label>Make SilverEgg</label>
+    <description>Make SilverEgg.</description>
+    <jobString>Making SilverEgg.</jobString>
     <workSpeedStat>SmeltingSpeed</workSpeedStat>
     <effectWorking>Cook</effectWorking>
     <soundWorking>Recipe_Machining</soundWorking>

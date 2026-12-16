@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  <!-- EN: 金蛋 -->
-  <EggJinChickenFertilized.label>金蛋</EggJinChickenFertilized.label>
-  <!-- EN: 金色的鸡蛋。 -->
-  <EggJinChickenFertilized.description>金色的鸡蛋。</EggJinChickenFertilized.description>
-  <!-- EN: 银蛋 -->
-  <EggYinChickenFertilized.label>银蛋</EggYinChickenFertilized.label>
-  <!-- EN: 银色的鸡蛋。 -->
-  <EggYinChickenFertilized.description>银色的鸡蛋。</EggYinChickenFertilized.description>
+  <!-- EN: GoldEgg -->
+  <EggJinChickenFertilized.label>GoldEgg</EggJinChickenFertilized.label>
+  <!-- EN: Golden eggs. -->
+  <EggJinChickenFertilized.description>Golden eggs.</EggJinChickenFertilized.description>
+  <!-- EN: SilverEgg -->
+  <EggYinChickenFertilized.label>SilverEgg</EggYinChickenFertilized.label>
+  <!-- EN: silver egg. -->
+  <EggYinChickenFertilized.description>silver egg.</EggYinChickenFertilized.description>
 </LanguageData>
